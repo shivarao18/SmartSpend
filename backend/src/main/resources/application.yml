@@ -1,0 +1,44 @@
+server:
+  port: ${SERVER_PORT:8090}
+
+spring:
+  application:
+    name: smartspend
+  main:
+    banner-mode: off
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5433/smartspend}
+    username: ${SPRING_DATASOURCE_USERNAME:smartspend}
+    password: ${SPRING_DATASOURCE_PASSWORD:smartspend}
+    hikari:
+      maximum-pool-size: 10
+  flyway:
+    enabled: true
+  data:
+    redis:
+      host: ${SPRING_DATA_REDIS_HOST:localhost}
+      port: ${SPRING_DATA_REDIS_PORT:6379}
+      timeout: 2s
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 5MB
+
+smartspend:
+  ai:
+    mode: ${SMARTSPEND_AI_MODE:offline}
+    openai:
+      base-url: ${OPENAI_BASE_URL:https://api.openai.com}
+      api-key: ${OPENAI_API_KEY:}
+      chat-model: ${OPENAI_CHAT_MODEL:gpt-4o-mini}
+      embedding-model: ${OPENAI_EMBEDDING_MODEL:text-embedding-3-small}
+      embedding-dimensions: ${OPENAI_EMBEDDING_DIMENSIONS:384}
+  cache:
+    summary-ttl: 5m
+  seed-on-startup: ${SMARTSPEND_SEED_ON_STARTUP:true}
+  data-year: 2025
+
+logging:
+  level:
+    com.smartspend: INFO
+    io.lettuce.core: WARN

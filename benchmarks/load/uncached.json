@@ -1,0 +1,9 @@
+{
+  "bypassCache": true,
+  "requests": 27758,
+  "failed": 0,
+  "avgMs": 15.00711993432515,
+  "medianMs": 14.756835,
+  "p95Ms": 25.912396349999998,
+  "metric": "http_req_duration{scenario:measure}"
+}

@@ -1,0 +1,801 @@
+[ {
+  "id" : "q1",
+  "slice" : "category",
+  "query" : "how much did I spend on dining in March 2025",
+  "category" : "Dining",
+  "start" : "2025-03-01",
+  "end" : "2025-03-31",
+  "merchant" : null
+}, {
+  "id" : "q2",
+  "slice" : "category",
+  "query" : "how much did I spend on dining in April 2025",
+  "category" : "Dining",
+  "start" : "2025-04-01",
+  "end" : "2025-04-30",
+  "merchant" : null
+}, {
+  "id" : "q3",
+  "slice" : "category",
+  "query" : "how much did I spend on dining in July 2025",
+  "category" : "Dining",
+  "start" : "2025-07-01",
+  "end" : "2025-07-31",
+  "merchant" : null
+}, {
+  "id" : "q4",
+  "slice" : "category",
+  "query" : "how much did I spend on dining in November 2025",
+  "category" : "Dining",
+  "start" : "2025-11-01",
+  "end" : "2025-11-30",
+  "merchant" : null
+}, {
+  "id" : "q5",
+  "slice" : "category",
+  "query" : "how much did I spend on groceries in March 2025",
+  "category" : "Groceries",
+  "start" : "2025-03-01",
+  "end" : "2025-03-31",
+  "merchant" : null
+}, {
+  "id" : "q6",
+  "slice" : "category",
+  "query" : "how much did I spend on groceries in April 2025",
+  "category" : "Groceries",
+  "start" : "2025-04-01",
+  "end" : "2025-04-30",
+  "merchant" : null
+}, {
+  "id" : "q7",
+  "slice" : "category",
+  "query" : "how much did I spend on groceries in July 2025",
+  "category" : "Groceries",
+  "start" : "2025-07-01",
+  "end" : "2025-07-31",
+  "merchant" : null
+}, {
+  "id" : "q8",
+  "slice" : "category",
+  "query" : "how much did I spend on groceries in November 2025",
+  "category" : "Groceries",
+  "start" : "2025-11-01",
+  "end" : "2025-11-30",
+  "merchant" : null
+}, {
+  "id" : "q9",
+  "slice" : "category",
+  "query" : "how much did I spend on transport in March 2025",
+  "category" : "Transport",
+  "start" : "2025-03-01",
+  "end" : "2025-03-31",
+  "merchant" : null
+}, {
+  "id" : "q10",
+  "slice" : "category",
+  "query" : "how much did I spend on transport in April 2025",
+  "category" : "Transport",
+  "start" : "2025-04-01",
+  "end" : "2025-04-30",
+  "merchant" : null
+}, {
+  "id" : "q11",
+  "slice" : "category",
+  "query" : "how much did I spend on transport in July 2025",
+  "category" : "Transport",
+  "start" : "2025-07-01",
+  "end" : "2025-07-31",
+  "merchant" : null
+}, {
+  "id" : "q12",
+  "slice" : "category",
+  "query" : "how much did I spend on transport in November 2025",
+  "category" : "Transport",
+  "start" : "2025-11-01",
+  "end" : "2025-11-30",
+  "merchant" : null
+}, {
+  "id" : "q13",
+  "slice" : "category",
+  "query" : "how much did I spend on rent in March 2025",
+  "category" : "Rent",
+  "start" : "2025-03-01",
+  "end" : "2025-03-31",
+  "merchant" : null
+}, {
+  "id" : "q14",
+  "slice" : "category",
+  "query" : "how much did I spend on rent in April 2025",
+  "category" : "Rent",
+  "start" : "2025-04-01",
+  "end" : "2025-04-30",
+  "merchant" : null
+}, {
+  "id" : "q15",
+  "slice" : "category",
+  "query" : "how much did I spend on rent in July 2025",
+  "category" : "Rent",
+  "start" : "2025-07-01",
+  "end" : "2025-07-31",
+  "merchant" : null
+}, {
+  "id" : "q16",
+  "slice" : "category",
+  "query" : "how much did I spend on rent in November 2025",
+  "category" : "Rent",
+  "start" : "2025-11-01",
+  "end" : "2025-11-30",
+  "merchant" : null
+}, {
+  "id" : "q17",
+  "slice" : "category",
+  "query" : "how much did I spend on utilities in March 2025",
+  "category" : "Utilities",
+  "start" : "2025-03-01",
+  "end" : "2025-03-31",
+  "merchant" : null
+}, {
+  "id" : "q18",
+  "slice" : "category",
+  "query" : "how much did I spend on utilities in April 2025",
+  "category" : "Utilities",
+  "start" : "2025-04-01",
+  "end" : "2025-04-30",
+  "merchant" : null
+}, {
+  "id" : "q19",
+  "slice" : "category",
+  "query" : "how much did I spend on utilities in July 2025",
+  "category" : "Utilities",
+  "start" : "2025-07-01",
+  "end" : "2025-07-31",
+  "merchant" : null
+}, {
+  "id" : "q20",
+  "slice" : "category",
+  "query" : "how much did I spend on utilities in November 2025",
+  "category" : "Utilities",
+  "start" : "2025-11-01",
+  "end" : "2025-11-30",
+  "merchant" : null
+}, {
+  "id" : "q21",
+  "slice" : "category",
+  "query" : "how much did I spend on shopping in March 2025",
+  "category" : "Shopping",
+  "start" : "2025-03-01",
+  "end" : "2025-03-31",
+  "merchant" : null
+}, {
+  "id" : "q22",
+  "slice" : "category",
+  "query" : "how much did I spend on shopping in April 2025",
+  "category" : "Shopping",
+  "start" : "2025-04-01",
+  "end" : "2025-04-30",
+  "merchant" : null
+}, {
+  "id" : "q23",
+  "slice" : "category",
+  "query" : "how much did I spend on shopping in July 2025",
+  "category" : "Shopping",
+  "start" : "2025-07-01",
+  "end" : "2025-07-31",
+  "merchant" : null
+}, {
+  "id" : "q24",
+  "slice" : "category",
+  "query" : "how much did I spend on shopping in November 2025",
+  "category" : "Shopping",
+  "start" : "2025-11-01",
+  "end" : "2025-11-30",
+  "merchant" : null
+}, {
+  "id" : "q26",
+  "slice" : "category",
+  "query" : "how much did I spend on entertainment in April 2025",
+  "category" : "Entertainment",
+  "start" : "2025-04-01",
+  "end" : "2025-04-30",
+  "merchant" : null
+}, {
+  "id" : "q27",
+  "slice" : "category",
+  "query" : "how much did I spend on entertainment in July 2025",
+  "category" : "Entertainment",
+  "start" : "2025-07-01",
+  "end" : "2025-07-31",
+  "merchant" : null
+}, {
+  "id" : "q31",
+  "slice" : "category",
+  "query" : "how much did I spend on healthcare in July 2025",
+  "category" : "Healthcare",
+  "start" : "2025-07-01",
+  "end" : "2025-07-31",
+  "merchant" : null
+}, {
+  "id" : "q32",
+  "slice" : "category",
+  "query" : "how much did I spend on healthcare in November 2025",
+  "category" : "Healthcare",
+  "start" : "2025-11-01",
+  "end" : "2025-11-30",
+  "merchant" : null
+}, {
+  "id" : "q33",
+  "slice" : "category",
+  "query" : "how much did I spend on travel in March 2025",
+  "category" : "Travel",
+  "start" : "2025-03-01",
+  "end" : "2025-03-31",
+  "merchant" : null
+}, {
+  "id" : "q35",
+  "slice" : "category",
+  "query" : "how much did I spend on travel in July 2025",
+  "category" : "Travel",
+  "start" : "2025-07-01",
+  "end" : "2025-07-31",
+  "merchant" : null
+}, {
+  "id" : "q36",
+  "slice" : "category",
+  "query" : "how much did I spend on travel in November 2025",
+  "category" : "Travel",
+  "start" : "2025-11-01",
+  "end" : "2025-11-30",
+  "merchant" : null
+}, {
+  "id" : "q37",
+  "slice" : "category",
+  "query" : "how much did I spend on subscriptions in March 2025",
+  "category" : "Subscriptions",
+  "start" : "2025-03-01",
+  "end" : "2025-03-31",
+  "merchant" : null
+}, {
+  "id" : "q38",
+  "slice" : "category",
+  "query" : "how much did I spend on subscriptions in April 2025",
+  "category" : "Subscriptions",
+  "start" : "2025-04-01",
+  "end" : "2025-04-30",
+  "merchant" : null
+}, {
+  "id" : "q39",
+  "slice" : "category",
+  "query" : "how much did I spend on subscriptions in July 2025",
+  "category" : "Subscriptions",
+  "start" : "2025-07-01",
+  "end" : "2025-07-31",
+  "merchant" : null
+}, {
+  "id" : "q40",
+  "slice" : "category",
+  "query" : "how much did I spend on subscriptions in November 2025",
+  "category" : "Subscriptions",
+  "start" : "2025-11-01",
+  "end" : "2025-11-30",
+  "merchant" : null
+}, {
+  "id" : "q41",
+  "slice" : "synonym",
+  "query" : "restaurants spending in March 2025",
+  "category" : "Dining",
+  "start" : "2025-03-01",
+  "end" : "2025-03-31",
+  "merchant" : null
+}, {
+  "id" : "q42",
+  "slice" : "synonym",
+  "query" : "coffee spending in April 2025",
+  "category" : "Dining",
+  "start" : "2025-04-01",
+  "end" : "2025-04-30",
+  "merchant" : null
+}, {
+  "id" : "q43",
+  "slice" : "synonym",
+  "query" : "eating out spending in June 2025",
+  "category" : "Dining",
+  "start" : "2025-06-01",
+  "end" : "2025-06-30",
+  "merchant" : null
+}, {
+  "id" : "q44",
+  "slice" : "synonym",
+  "query" : "groceries spending in February 2025",
+  "category" : "Groceries",
+  "start" : "2025-02-01",
+  "end" : "2025-02-28",
+  "merchant" : null
+}, {
+  "id" : "q45",
+  "slice" : "synonym",
+  "query" : "supermarket spending in August 2025",
+  "category" : "Groceries",
+  "start" : "2025-08-01",
+  "end" : "2025-08-31",
+  "merchant" : null
+}, {
+  "id" : "q46",
+  "slice" : "synonym",
+  "query" : "uber spending in May 2025",
+  "category" : "Transport",
+  "start" : "2025-05-01",
+  "end" : "2025-05-31",
+  "merchant" : null
+}, {
+  "id" : "q47",
+  "slice" : "synonym",
+  "query" : "commute spending in September 2025",
+  "category" : "Transport",
+  "start" : "2025-09-01",
+  "end" : "2025-09-30",
+  "merchant" : null
+}, {
+  "id" : "q48",
+  "slice" : "synonym",
+  "query" : "fuel spending in October 2025",
+  "category" : "Transport",
+  "start" : "2025-10-01",
+  "end" : "2025-10-31",
+  "merchant" : null
+}, {
+  "id" : "q49",
+  "slice" : "synonym",
+  "query" : "lease spending in January 2025",
+  "category" : "Rent",
+  "start" : "2025-01-01",
+  "end" : "2025-01-31",
+  "merchant" : null
+}, {
+  "id" : "q50",
+  "slice" : "synonym",
+  "query" : "electricity spending in July 2025",
+  "category" : "Utilities",
+  "start" : "2025-07-01",
+  "end" : "2025-07-31",
+  "merchant" : null
+}, {
+  "id" : "q51",
+  "slice" : "synonym",
+  "query" : "internet spending in November 2025",
+  "category" : "Utilities",
+  "start" : "2025-11-01",
+  "end" : "2025-11-30",
+  "merchant" : null
+}, {
+  "id" : "q52",
+  "slice" : "synonym",
+  "query" : "retail spending in December 2025",
+  "category" : "Shopping",
+  "start" : "2025-12-01",
+  "end" : "2025-12-31",
+  "merchant" : null
+}, {
+  "id" : "q55",
+  "slice" : "synonym",
+  "query" : "doctor spending in January 2025",
+  "category" : "Healthcare",
+  "start" : "2025-01-01",
+  "end" : "2025-01-31",
+  "merchant" : null
+}, {
+  "id" : "q56",
+  "slice" : "synonym",
+  "query" : "flight spending in March 2025",
+  "category" : "Travel",
+  "start" : "2025-03-01",
+  "end" : "2025-03-31",
+  "merchant" : null
+}, {
+  "id" : "q57",
+  "slice" : "synonym",
+  "query" : "hotel spending in July 2025",
+  "category" : "Travel",
+  "start" : "2025-07-01",
+  "end" : "2025-07-31",
+  "merchant" : null
+}, {
+  "id" : "q58",
+  "slice" : "synonym",
+  "query" : "membership spending in May 2025",
+  "category" : "Subscriptions",
+  "start" : "2025-05-01",
+  "end" : "2025-05-31",
+  "merchant" : null
+}, {
+  "id" : "q59",
+  "slice" : "synonym",
+  "query" : "paycheck spending in February 2025",
+  "category" : "Income",
+  "start" : "2025-02-01",
+  "end" : "2025-02-28",
+  "merchant" : null
+}, {
+  "id" : "q60",
+  "slice" : "synonym",
+  "query" : "salary spending in June 2025",
+  "category" : "Income",
+  "start" : "2025-06-01",
+  "end" : "2025-06-30",
+  "merchant" : null
+}, {
+  "id" : "q61",
+  "slice" : "merchant",
+  "query" : "charges from Airbnb in 2025",
+  "category" : null,
+  "start" : null,
+  "end" : null,
+  "merchant" : "Airbnb"
+}, {
+  "id" : "q62",
+  "slice" : "merchant",
+  "query" : "charges from Alamo Drafthouse in 2025",
+  "category" : null,
+  "start" : null,
+  "end" : null,
+  "merchant" : "Alamo Drafthouse"
+}, {
+  "id" : "q63",
+  "slice" : "merchant",
+  "query" : "charges from Austin Energy in 2025",
+  "category" : null,
+  "start" : null,
+  "end" : null,
+  "merchant" : "Austin Energy"
+}, {
+  "id" : "q64",
+  "slice" : "merchant",
+  "query" : "charges from Bluebonnet Fiber in 2025",
+  "category" : null,
+  "start" : null,
+  "end" : null,
+  "merchant" : "Bluebonnet Fiber"
+}, {
+  "id" : "q65",
+  "slice" : "merchant",
+  "query" : "charges from CapMetro in 2025",
+  "category" : null,
+  "start" : null,
+  "end" : null,
+  "merchant" : "CapMetro"
+}, {
+  "id" : "q66",
+  "slice" : "merchant",
+  "query" : "charges from Chipotle in 2025",
+  "category" : null,
+  "start" : null,
+  "end" : null,
+  "merchant" : "Chipotle"
+}, {
+  "id" : "q67",
+  "slice" : "merchant",
+  "query" : "charges from Delta in 2025",
+  "category" : null,
+  "start" : null,
+  "end" : null,
+  "merchant" : "Delta"
+}, {
+  "id" : "q68",
+  "slice" : "merchant",
+  "query" : "charges from H-E-B in 2025",
+  "category" : null,
+  "start" : null,
+  "end" : null,
+  "merchant" : "H-E-B"
+}, {
+  "id" : "q69",
+  "slice" : "merchant",
+  "query" : "charges from iCloud in 2025",
+  "category" : null,
+  "start" : null,
+  "end" : null,
+  "merchant" : "iCloud"
+}, {
+  "id" : "q70",
+  "slice" : "merchant",
+  "query" : "charges from Lyft in 2025",
+  "category" : null,
+  "start" : null,
+  "end" : null,
+  "merchant" : "Lyft"
+}, {
+  "id" : "q71",
+  "slice" : "merchant",
+  "query" : "charges from Netflix in 2025",
+  "category" : null,
+  "start" : null,
+  "end" : null,
+  "merchant" : "Netflix"
+}, {
+  "id" : "q72",
+  "slice" : "merchant",
+  "query" : "charges from Oak & Elm Property in 2025",
+  "category" : null,
+  "start" : null,
+  "end" : null,
+  "merchant" : "Oak & Elm Property"
+}, {
+  "id" : "q73",
+  "slice" : "merchant",
+  "query" : "charges from REI in 2025",
+  "category" : null,
+  "start" : null,
+  "end" : null,
+  "merchant" : "REI"
+}, {
+  "id" : "q74",
+  "slice" : "merchant",
+  "query" : "charges from Shell in 2025",
+  "category" : null,
+  "start" : null,
+  "end" : null,
+  "merchant" : "Shell"
+}, {
+  "id" : "q75",
+  "slice" : "merchant",
+  "query" : "charges from Starbucks in 2025",
+  "category" : null,
+  "start" : null,
+  "end" : null,
+  "merchant" : "Starbucks"
+}, {
+  "id" : "q76",
+  "slice" : "merchant",
+  "query" : "charges from Target in 2025",
+  "category" : null,
+  "start" : null,
+  "end" : null,
+  "merchant" : "Target"
+}, {
+  "id" : "q77",
+  "slice" : "merchant",
+  "query" : "charges from Torchy's Tacos in 2025",
+  "category" : null,
+  "start" : null,
+  "end" : null,
+  "merchant" : "Torchy's Tacos"
+}, {
+  "id" : "q78",
+  "slice" : "merchant",
+  "query" : "charges from Trader Joe's in 2025",
+  "category" : null,
+  "start" : null,
+  "end" : null,
+  "merchant" : "Trader Joe's"
+}, {
+  "id" : "q79",
+  "slice" : "merchant",
+  "query" : "charges from Uchi in 2025",
+  "category" : null,
+  "start" : null,
+  "end" : null,
+  "merchant" : "Uchi"
+}, {
+  "id" : "q80",
+  "slice" : "merchant",
+  "query" : "charges from United Airlines in 2025",
+  "category" : null,
+  "start" : null,
+  "end" : null,
+  "merchant" : "United Airlines"
+}, {
+  "id" : "q81",
+  "slice" : "hard",
+  "query" : "brunch and dinner out in March 2025",
+  "category" : "Dining",
+  "start" : "2025-03-01",
+  "end" : "2025-03-31",
+  "merchant" : null
+}, {
+  "id" : "q82",
+  "slice" : "hard",
+  "query" : "rides to work and back in January 2025",
+  "category" : "Transport",
+  "start" : "2025-01-01",
+  "end" : "2025-01-31",
+  "merchant" : null
+}, {
+  "id" : "q83",
+  "slice" : "hard",
+  "query" : "apartment lease payment in February 2025",
+  "category" : "Rent",
+  "start" : "2025-02-01",
+  "end" : "2025-02-28",
+  "merchant" : null
+}, {
+  "id" : "q84",
+  "slice" : "hard",
+  "query" : "the bill for keeping the lights on in July 2025",
+  "category" : "Utilities",
+  "start" : "2025-07-01",
+  "end" : "2025-07-31",
+  "merchant" : null
+}, {
+  "id" : "q85",
+  "slice" : "hard",
+  "query" : "copay after my annual physical in January 2025",
+  "category" : "Healthcare",
+  "start" : "2025-01-01",
+  "end" : "2025-01-31",
+  "merchant" : null
+}, {
+  "id" : "q86",
+  "slice" : "hard",
+  "query" : "boarding passes and checked bags in March 2025",
+  "category" : "Travel",
+  "start" : "2025-03-01",
+  "end" : "2025-03-31",
+  "merchant" : null
+}, {
+  "id" : "q87",
+  "slice" : "hard",
+  "query" : "produce and pantry restock in August 2025",
+  "category" : "Groceries",
+  "start" : "2025-08-01",
+  "end" : "2025-08-31",
+  "merchant" : null
+}, {
+  "id" : "q88",
+  "slice" : "hard",
+  "query" : "late-night online carts in November 2025",
+  "category" : "Shopping",
+  "start" : "2025-11-01",
+  "end" : "2025-11-30",
+  "merchant" : null
+}, {
+  "id" : "q89",
+  "slice" : "hard",
+  "query" : "weekend show tickets in June 2025",
+  "category" : "Entertainment",
+  "start" : "2025-06-01",
+  "end" : "2025-06-30",
+  "merchant" : null
+}, {
+  "id" : "q90",
+  "slice" : "hard",
+  "query" : "apps I pay for every month in September 2025",
+  "category" : "Subscriptions",
+  "start" : "2025-09-01",
+  "end" : "2025-09-30",
+  "merchant" : null
+}, {
+  "id" : "q91",
+  "slice" : "income",
+  "query" : "paycheck deposits in January 2025",
+  "category" : "Income",
+  "start" : "2025-01-01",
+  "end" : "2025-01-31",
+  "merchant" : null
+}, {
+  "id" : "q92",
+  "slice" : "income",
+  "query" : "paycheck deposits in February 2025",
+  "category" : "Income",
+  "start" : "2025-02-01",
+  "end" : "2025-02-28",
+  "merchant" : null
+}, {
+  "id" : "q93",
+  "slice" : "income",
+  "query" : "paycheck deposits in March 2025",
+  "category" : "Income",
+  "start" : "2025-03-01",
+  "end" : "2025-03-31",
+  "merchant" : null
+}, {
+  "id" : "q94",
+  "slice" : "income",
+  "query" : "paycheck deposits in April 2025",
+  "category" : "Income",
+  "start" : "2025-04-01",
+  "end" : "2025-04-30",
+  "merchant" : null
+}, {
+  "id" : "q95",
+  "slice" : "income",
+  "query" : "paycheck deposits in May 2025",
+  "category" : "Income",
+  "start" : "2025-05-01",
+  "end" : "2025-05-31",
+  "merchant" : null
+}, {
+  "id" : "q96",
+  "slice" : "income",
+  "query" : "paycheck deposits in June 2025",
+  "category" : "Income",
+  "start" : "2025-06-01",
+  "end" : "2025-06-30",
+  "merchant" : null
+}, {
+  "id" : "q97",
+  "slice" : "income",
+  "query" : "paycheck deposits in July 2025",
+  "category" : "Income",
+  "start" : "2025-07-01",
+  "end" : "2025-07-31",
+  "merchant" : null
+}, {
+  "id" : "q98",
+  "slice" : "income",
+  "query" : "paycheck deposits in August 2025",
+  "category" : "Income",
+  "start" : "2025-08-01",
+  "end" : "2025-08-31",
+  "merchant" : null
+}, {
+  "id" : "q99",
+  "slice" : "income",
+  "query" : "paycheck deposits in September 2025",
+  "category" : "Income",
+  "start" : "2025-09-01",
+  "end" : "2025-09-30",
+  "merchant" : null
+}, {
+  "id" : "q100",
+  "slice" : "income",
+  "query" : "paycheck deposits in October 2025",
+  "category" : "Income",
+  "start" : "2025-10-01",
+  "end" : "2025-10-31",
+  "merchant" : null
+}, {
+  "id" : "q101",
+  "slice" : "category",
+  "query" : "how much did I spend on dining in January 2025",
+  "category" : "Dining",
+  "start" : "2025-01-01",
+  "end" : "2025-01-31",
+  "merchant" : null
+}, {
+  "id" : "q102",
+  "slice" : "category",
+  "query" : "how much did I spend on dining in February 2025",
+  "category" : "Dining",
+  "start" : "2025-02-01",
+  "end" : "2025-02-28",
+  "merchant" : null
+}, {
+  "id" : "q103",
+  "slice" : "category",
+  "query" : "how much did I spend on dining in May 2025",
+  "category" : "Dining",
+  "start" : "2025-05-01",
+  "end" : "2025-05-31",
+  "merchant" : null
+}, {
+  "id" : "q104",
+  "slice" : "category",
+  "query" : "how much did I spend on dining in June 2025",
+  "category" : "Dining",
+  "start" : "2025-06-01",
+  "end" : "2025-06-30",
+  "merchant" : null
+}, {
+  "id" : "q105",
+  "slice" : "category",
+  "query" : "how much did I spend on dining in August 2025",
+  "category" : "Dining",
+  "start" : "2025-08-01",
+  "end" : "2025-08-31",
+  "merchant" : null
+}, {
+  "id" : "q106",
+  "slice" : "category",
+  "query" : "how much did I spend on dining in September 2025",
+  "category" : "Dining",
+  "start" : "2025-09-01",
+  "end" : "2025-09-30",
+  "merchant" : null
+}, {
+  "id" : "q107",
+  "slice" : "category",
+  "query" : "how much did I spend on dining in October 2025",
+  "category" : "Dining",
+  "start" : "2025-10-01",
+  "end" : "2025-10-31",
+  "merchant" : null
+} ]

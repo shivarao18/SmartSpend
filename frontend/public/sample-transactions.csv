@@ -1,0 +1,5 @@
+date,merchant,category,amount,description,account_name,account_number
+2025-06-02,Chipotle,Dining,-13.40,team lunch card 4111 1111 1111 1111,Rewards Visa,4111111111111111
+2025-06-03,H-E-B,Groceries,-86.12,weekly groceries,Rewards Visa,
+2025-06-04,Northwind Labs,Income,3240.18,paycheck email alex.chen@example.com,Everyday Checking,
+2025-06-05,Austin Energy,Utilities,-102.44,electric bill phone (512) 555-0148,Everyday Checking,

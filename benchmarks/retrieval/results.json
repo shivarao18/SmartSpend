@@ -1,0 +1,956 @@
+{
+  "summary" : {
+    "k" : 5,
+    "embedder" : "hashing-semantic-384",
+    "reranker" : "onnx-ms-marco-TinyBERT-L-2-v2",
+    "candidateLimit" : 20,
+    "rrfK" : 60,
+    "queriesAuthored" : 100,
+    "stages" : {
+      "vector" : {
+        "queries" : 100,
+        "hitAt1" : 0.92,
+        "hitAt5" : 0.93,
+        "recallAt5" : 0.7092,
+        "mrr" : 0.9225,
+        "hardQueries" : 10,
+        "hardHitAt1" : 0.2,
+        "hardHitAt5" : 0.3,
+        "hardRecallAt5" : 0.25,
+        "hardMrr" : 0.225,
+        "p95Ms" : 3.0272,
+        "medianMs" : 2.2301
+      },
+      "hybrid" : {
+        "queries" : 100,
+        "hitAt1" : 0.91,
+        "hitAt5" : 0.93,
+        "recallAt5" : 0.6382,
+        "mrr" : 0.92,
+        "hardQueries" : 10,
+        "hardHitAt1" : 0.4,
+        "hardHitAt5" : 0.5,
+        "hardRecallAt5" : 0.2833,
+        "hardMrr" : 0.45,
+        "p95Ms" : 4.8674,
+        "medianMs" : 3.9672
+      },
+      "rerank" : {
+        "queries" : 100,
+        "hitAt1" : 0.93,
+        "hitAt5" : 0.95,
+        "recallAt5" : 0.7011,
+        "mrr" : 0.9383,
+        "hardQueries" : 10,
+        "hardHitAt1" : 0.6,
+        "hardHitAt5" : 0.7,
+        "hardRecallAt5" : 0.4833,
+        "hardMrr" : 0.6333,
+        "p95Ms" : 14.4287,
+        "medianMs" : 13.2466
+      }
+    },
+    "accuracyDefinition" : "Hit@5: share of queries whose top 5 chunks include at least one metadata-relevant chunk"
+  },
+  "queries" : [ {
+    "query" : "how much did I spend on dining in March 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Dining",
+    "slice" : "category",
+    "recallAt5" : 0.4167,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q1"
+  }, {
+    "query" : "how much did I spend on dining in April 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Dining",
+    "slice" : "category",
+    "recallAt5" : 0.4167,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q2"
+  }, {
+    "query" : "how much did I spend on dining in July 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Dining",
+    "slice" : "category",
+    "recallAt5" : 0.5,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q3"
+  }, {
+    "query" : "how much did I spend on dining in November 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Dining",
+    "slice" : "category",
+    "recallAt5" : 0.3846,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q4"
+  }, {
+    "query" : "how much did I spend on groceries in March 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Groceries",
+    "slice" : "category",
+    "recallAt5" : 0.5556,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q5"
+  }, {
+    "query" : "how much did I spend on groceries in April 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Groceries",
+    "slice" : "category",
+    "recallAt5" : 0.625,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q6"
+  }, {
+    "query" : "how much did I spend on groceries in July 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Groceries",
+    "slice" : "category",
+    "recallAt5" : 0.625,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q7"
+  }, {
+    "query" : "how much did I spend on groceries in November 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Groceries",
+    "slice" : "category",
+    "recallAt5" : 0.7143,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q8"
+  }, {
+    "query" : "how much did I spend on transport in March 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Transport",
+    "slice" : "category",
+    "recallAt5" : 0.7143,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q9"
+  }, {
+    "query" : "how much did I spend on transport in April 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Transport",
+    "slice" : "category",
+    "recallAt5" : 0.625,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q10"
+  }, {
+    "query" : "how much did I spend on transport in July 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Transport",
+    "slice" : "category",
+    "recallAt5" : 0.7143,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q11"
+  }, {
+    "query" : "how much did I spend on transport in November 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Transport",
+    "slice" : "category",
+    "recallAt5" : 0.5556,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q12"
+  }, {
+    "query" : "how much did I spend on rent in March 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Rent",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q13"
+  }, {
+    "query" : "how much did I spend on rent in April 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Rent",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q14"
+  }, {
+    "query" : "how much did I spend on rent in July 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Rent",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q15"
+  }, {
+    "query" : "how much did I spend on rent in November 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Rent",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q16"
+  }, {
+    "query" : "how much did I spend on utilities in March 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Utilities",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q17"
+  }, {
+    "query" : "how much did I spend on utilities in April 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Utilities",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q18"
+  }, {
+    "query" : "how much did I spend on utilities in July 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Utilities",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q19"
+  }, {
+    "query" : "how much did I spend on utilities in November 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Utilities",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q20"
+  }, {
+    "query" : "how much did I spend on shopping in March 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Shopping",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q21"
+  }, {
+    "query" : "how much did I spend on shopping in April 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Shopping",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q22"
+  }, {
+    "query" : "how much did I spend on shopping in July 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Shopping",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q23"
+  }, {
+    "query" : "how much did I spend on shopping in November 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Shopping",
+    "slice" : "category",
+    "recallAt5" : 0.8333,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q24"
+  }, {
+    "query" : "how much did I spend on entertainment in April 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Entertainment",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q26"
+  }, {
+    "query" : "how much did I spend on entertainment in July 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Entertainment",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q27"
+  }, {
+    "query" : "how much did I spend on healthcare in July 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Healthcare",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q31"
+  }, {
+    "query" : "how much did I spend on healthcare in November 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Healthcare",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q32"
+  }, {
+    "query" : "how much did I spend on travel in March 2025",
+    "reciprocalRank" : 0.5,
+    "topCategory" : "Transport",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : false,
+    "id" : "q33"
+  }, {
+    "query" : "how much did I spend on travel in July 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Travel",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q35"
+  }, {
+    "query" : "how much did I spend on travel in November 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Travel",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q36"
+  }, {
+    "query" : "how much did I spend on subscriptions in March 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Subscriptions",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q37"
+  }, {
+    "query" : "how much did I spend on subscriptions in April 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Subscriptions",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q38"
+  }, {
+    "query" : "how much did I spend on subscriptions in July 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Subscriptions",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q39"
+  }, {
+    "query" : "how much did I spend on subscriptions in November 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Subscriptions",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q40"
+  }, {
+    "query" : "restaurants spending in March 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Dining",
+    "slice" : "synonym",
+    "recallAt5" : 0.4167,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q41"
+  }, {
+    "query" : "coffee spending in April 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Dining",
+    "slice" : "synonym",
+    "recallAt5" : 0.25,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q42"
+  }, {
+    "query" : "eating out spending in June 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Dining",
+    "slice" : "synonym",
+    "recallAt5" : 0.5556,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q43"
+  }, {
+    "query" : "groceries spending in February 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Groceries",
+    "slice" : "synonym",
+    "recallAt5" : 0.8333,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q44"
+  }, {
+    "query" : "supermarket spending in August 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Groceries",
+    "slice" : "synonym",
+    "recallAt5" : 0.8333,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q45"
+  }, {
+    "query" : "uber spending in May 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Transport",
+    "slice" : "synonym",
+    "recallAt5" : 0.3333,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q46"
+  }, {
+    "query" : "commute spending in September 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Transport",
+    "slice" : "synonym",
+    "recallAt5" : 0.5556,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q47"
+  }, {
+    "query" : "fuel spending in October 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Transport",
+    "slice" : "synonym",
+    "recallAt5" : 0.5714,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q48"
+  }, {
+    "query" : "lease spending in January 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Rent",
+    "slice" : "synonym",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q49"
+  }, {
+    "query" : "electricity spending in July 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Utilities",
+    "slice" : "synonym",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q50"
+  }, {
+    "query" : "internet spending in November 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Utilities",
+    "slice" : "synonym",
+    "recallAt5" : 0.6667,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q51"
+  }, {
+    "query" : "retail spending in December 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Shopping",
+    "slice" : "synonym",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q52"
+  }, {
+    "query" : "doctor spending in January 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Healthcare",
+    "slice" : "synonym",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q55"
+  }, {
+    "query" : "flight spending in March 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Travel",
+    "slice" : "synonym",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q56"
+  }, {
+    "query" : "hotel spending in July 2025",
+    "reciprocalRank" : 0.0,
+    "topCategory" : "Dining",
+    "slice" : "synonym",
+    "recallAt5" : 0.0,
+    "hitAt5" : false,
+    "hitAt1" : false,
+    "id" : "q57"
+  }, {
+    "query" : "membership spending in May 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Subscriptions",
+    "slice" : "synonym",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q58"
+  }, {
+    "query" : "paycheck spending in February 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Income",
+    "slice" : "synonym",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q59"
+  }, {
+    "query" : "salary spending in June 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Income",
+    "slice" : "synonym",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q60"
+  }, {
+    "query" : "charges from Airbnb in 2025",
+    "reciprocalRank" : 0.0,
+    "topCategory" : "Transport",
+    "slice" : "merchant",
+    "recallAt5" : 0.0,
+    "hitAt5" : false,
+    "hitAt1" : false,
+    "id" : "q61"
+  }, {
+    "query" : "charges from Alamo Drafthouse in 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Entertainment",
+    "slice" : "merchant",
+    "recallAt5" : 0.4545,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q62"
+  }, {
+    "query" : "charges from Austin Energy in 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Utilities",
+    "slice" : "merchant",
+    "recallAt5" : 0.4167,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q63"
+  }, {
+    "query" : "charges from Bluebonnet Fiber in 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Utilities",
+    "slice" : "merchant",
+    "recallAt5" : 0.4167,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q64"
+  }, {
+    "query" : "charges from CapMetro in 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Transport",
+    "slice" : "merchant",
+    "recallAt5" : 0.3125,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q65"
+  }, {
+    "query" : "charges from Chipotle in 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Dining",
+    "slice" : "merchant",
+    "recallAt5" : 0.1389,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q66"
+  }, {
+    "query" : "charges from Delta in 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Travel",
+    "slice" : "merchant",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q67"
+  }, {
+    "query" : "charges from H-E-B in 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Groceries",
+    "slice" : "merchant",
+    "recallAt5" : 0.082,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q68"
+  }, {
+    "query" : "charges from iCloud in 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Subscriptions",
+    "slice" : "merchant",
+    "recallAt5" : 0.4167,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q69"
+  }, {
+    "query" : "charges from Lyft in 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Transport",
+    "slice" : "merchant",
+    "recallAt5" : 0.1667,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q70"
+  }, {
+    "query" : "charges from Netflix in 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Subscriptions",
+    "slice" : "merchant",
+    "recallAt5" : 0.4167,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q71"
+  }, {
+    "query" : "charges from Oak & Elm Property in 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Rent",
+    "slice" : "merchant",
+    "recallAt5" : 0.4167,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q72"
+  }, {
+    "query" : "charges from REI in 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Shopping",
+    "slice" : "merchant",
+    "recallAt5" : 0.625,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q73"
+  }, {
+    "query" : "charges from Shell in 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Transport",
+    "slice" : "merchant",
+    "recallAt5" : 0.2778,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q74"
+  }, {
+    "query" : "charges from Starbucks in 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Dining",
+    "slice" : "merchant",
+    "recallAt5" : 0.119,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q75"
+  }, {
+    "query" : "charges from Target in 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Shopping",
+    "slice" : "merchant",
+    "recallAt5" : 0.2941,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q76"
+  }, {
+    "query" : "charges from Torchy's Tacos in 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Dining",
+    "slice" : "merchant",
+    "recallAt5" : 0.2381,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q77"
+  }, {
+    "query" : "charges from Trader Joe's in 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Groceries",
+    "slice" : "merchant",
+    "recallAt5" : 0.2632,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q78"
+  }, {
+    "query" : "charges from Uchi in 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Dining",
+    "slice" : "merchant",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q79"
+  }, {
+    "query" : "charges from United Airlines in 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Travel",
+    "slice" : "merchant",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q80"
+  }, {
+    "query" : "brunch and dinner out in March 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Dining",
+    "slice" : "hard",
+    "recallAt5" : 0.4167,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q81"
+  }, {
+    "query" : "rides to work and back in January 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Transport",
+    "slice" : "hard",
+    "recallAt5" : 0.5,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q82"
+  }, {
+    "query" : "apartment lease payment in February 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Rent",
+    "slice" : "hard",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q83"
+  }, {
+    "query" : "the bill for keeping the lights on in July 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Utilities",
+    "slice" : "hard",
+    "recallAt5" : 0.6667,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q84"
+  }, {
+    "query" : "copay after my annual physical in January 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Healthcare",
+    "slice" : "hard",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q85"
+  }, {
+    "query" : "boarding passes and checked bags in March 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Travel",
+    "slice" : "hard",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q86"
+  }, {
+    "query" : "produce and pantry restock in August 2025",
+    "reciprocalRank" : 0.0,
+    "topCategory" : "Dining",
+    "slice" : "hard",
+    "recallAt5" : 0.0,
+    "hitAt5" : false,
+    "hitAt1" : false,
+    "id" : "q87"
+  }, {
+    "query" : "late-night online carts in November 2025",
+    "reciprocalRank" : 0.0,
+    "topCategory" : "Dining",
+    "slice" : "hard",
+    "recallAt5" : 0.0,
+    "hitAt5" : false,
+    "hitAt1" : false,
+    "id" : "q88"
+  }, {
+    "query" : "weekend show tickets in June 2025",
+    "reciprocalRank" : 0.0,
+    "topCategory" : "Dining",
+    "slice" : "hard",
+    "recallAt5" : 0.0,
+    "hitAt5" : false,
+    "hitAt1" : false,
+    "id" : "q89"
+  }, {
+    "query" : "apps I pay for every month in September 2025",
+    "reciprocalRank" : 0.3333,
+    "topCategory" : "Income",
+    "slice" : "hard",
+    "recallAt5" : 0.25,
+    "hitAt5" : true,
+    "hitAt1" : false,
+    "id" : "q90"
+  }, {
+    "query" : "paycheck deposits in January 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Income",
+    "slice" : "income",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q91"
+  }, {
+    "query" : "paycheck deposits in February 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Income",
+    "slice" : "income",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q92"
+  }, {
+    "query" : "paycheck deposits in March 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Income",
+    "slice" : "income",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q93"
+  }, {
+    "query" : "paycheck deposits in April 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Income",
+    "slice" : "income",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q94"
+  }, {
+    "query" : "paycheck deposits in May 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Income",
+    "slice" : "income",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q95"
+  }, {
+    "query" : "paycheck deposits in June 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Income",
+    "slice" : "income",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q96"
+  }, {
+    "query" : "paycheck deposits in July 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Income",
+    "slice" : "income",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q97"
+  }, {
+    "query" : "paycheck deposits in August 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Income",
+    "slice" : "income",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q98"
+  }, {
+    "query" : "paycheck deposits in September 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Income",
+    "slice" : "income",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q99"
+  }, {
+    "query" : "paycheck deposits in October 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Income",
+    "slice" : "income",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q100"
+  }, {
+    "query" : "how much did I spend on dining in January 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Dining",
+    "slice" : "category",
+    "recallAt5" : 0.625,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q101"
+  }, {
+    "query" : "how much did I spend on dining in February 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Dining",
+    "slice" : "category",
+    "recallAt5" : 0.5556,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q102"
+  }, {
+    "query" : "how much did I spend on dining in May 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Dining",
+    "slice" : "category",
+    "recallAt5" : 0.4545,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q103"
+  }, {
+    "query" : "how much did I spend on dining in June 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Dining",
+    "slice" : "category",
+    "recallAt5" : 0.5556,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q104"
+  }, {
+    "query" : "how much did I spend on dining in August 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Dining",
+    "slice" : "category",
+    "recallAt5" : 0.7143,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q105"
+  }, {
+    "query" : "how much did I spend on dining in September 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Dining",
+    "slice" : "category",
+    "recallAt5" : 0.625,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q106"
+  }, {
+    "query" : "how much did I spend on dining in October 2025",
+    "reciprocalRank" : 1.0,
+    "topCategory" : "Dining",
+    "slice" : "category",
+    "recallAt5" : 1.0,
+    "hitAt5" : true,
+    "hitAt1" : true,
+    "id" : "q107"
+  } ]
+}
